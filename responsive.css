@@ -6,8 +6,11 @@
 }
 .offer-box{
     gap: 2rem;
+    padding: 3rem;
 }
-
+.offer-img img{
+    width: 180px;
+}
 }
 
 
@@ -38,6 +41,10 @@
 .offer-box{
     gap: 2rem;
     justify-content: space-evenly;
+    padding: 3rem;
+}
+.offer-img img{
+    width: 160px;
 }
 .offer-section-container{
     grid-template-columns: 1fr;
@@ -140,7 +147,16 @@
     flex-direction: column;
     align-items: center;
     text-align: center;
-    
+    padding: 3rem 2rem;
+}
+.offer-img img{
+    width: 180px;
+}
+.offer-price{
+    width: 7rem;
+    height: 7rem;
+    padding: 1.2rem;
+    font-size: 1.4rem;
 }
 .image-highlights{
     position: absolute;

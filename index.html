@@ -30,8 +30,9 @@
           </ul>
 
           <div class="nav-btns">
-            <a href="#" class="cart-btn">
+            <a href="#" class="cart-btn" id="cartToggle">
               <i class="ri-shopping-cart-fill"></i>
+              <span class="cart-badge" id="cartBadge">0</span>
             </a>
             <a href="#" class="user-btn">
               <i class="ri-user-3-line"></i>
@@ -54,6 +55,37 @@
           </ul>
       </nav>
     </header>
+
+<!-- ---------------cart-sidebar----------- -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3 class="little-heading">Your Cart</h3>
+        <i class="ri-close-fill" id="cartClose"></i>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <div class="cart-empty">
+          <i class="ri-shopping-cart-2-line"></i>
+          <p class="para-gray">Your cart is empty</p>
+        </div>
+      </div>
+      <div class="cart-footer" id="cartFooter">
+        <div class="cart-total">
+          <h4 class="little-heading">Total:</h4>
+          <h4 class="little-heading" id="cartTotal">$0</h4>
+        </div>
+        <button class="primary-btn cart-checkout">Order Now</button>
+      </div>
+    </div>
+
+<!-- ---------------toast-notification----------- -->
+    <div class="toast" id="toast">
+      <i class="ri-check-double-line toast-icon"></i>
+      <div class="toast-text">
+        <h4 class="little-heading" id="toastTitle">Added to Cart</h4>
+        <p class="para-gray" id="toastMsg">Product has been added</p>
+      </div>
+    </div>
 
 <!-- ----------------------hero--section----------- -->
 
@@ -125,101 +157,101 @@
       </div>
 
       <div class="menu-section-grid wrapper">
-        <div class="menu-card">
+        <div class="menu-card" data-name="Special Designer Chocolate Red" data-price="75" data-img="images/cake1.jpg">
           <img src="images/cake1.jpg" alt="" />
           <div class="menu-text">
             <h4 class="little-heading">Special Designer Chocolate Red</h4>
             <p class="para-gray">Say it with Chocolate, seal it with love!</p>
             <div class="product-price">
               <div class="pricing little-heading">$75</div>
-              <a href="#" class="primary-btn">Add</a>
+              <button class="primary-btn add-to-cart">Add</button>
             </div>
           </div>
         </div>
 
-        <div class="menu-card">
+        <div class="menu-card" data-name="Exotic Choco Overload" data-price="50" data-img="images/cake2.jpg">
           <img src="images/cake2.jpg" alt="" />
           <div class="menu-text">
-            <h4 class="little-heading">Special Designer Chocolate Red</h4>
+            <h4 class="little-heading">Exotic Choco Overload</h4>
             <p class="para-gray">Say it with Chocolate, seal it with love!</p>
             <div class="product-price">
-              <div class="pricing little-heading">$75</div>
-              <a href="#" class="primary-btn">Add</a>
+              <div class="pricing little-heading">$50</div>
+              <button class="primary-btn add-to-cart">Add</button>
             </div>
           </div>
         </div>
 
-        <div class="menu-card">
+        <div class="menu-card" data-name="Designer Golden Heart" data-price="62" data-img="images/cake3.jpg">
           <div class="menu-img">
             <img src="images/cake3.jpg" alt="" />
           </div>
 
           <div class="menu-text">
-            <h4 class="little-heading">Special Designer Chocolate Red</h4>
+            <h4 class="little-heading">Designer Golden Heart</h4>
             <p class="para-gray">Say it with Chocolate, seal it with love!</p>
             <div class="product-price">
-              <div class="pricing little-heading">$75</div>
-              <a href="#" class="primary-btn">Add</a>
+              <div class="pricing little-heading">$62</div>
+              <button class="primary-btn add-to-cart">Add</button>
             </div>
           </div>
         </div>
 
-        <div class="menu-card">
+        <div class="menu-card" data-name="Special Designer Choco Stick" data-price="75" data-img="images/cake4.jpg">
           <img src="images/cake4.jpg" alt="" />
           <div class="menu-text">
-            <h4 class="little-heading">Special Designer Chocolate Red</h4>
+            <h4 class="little-heading">Special Designer Choco Stick</h4>
             <p class="para-gray">Say it with Chocolate, seal it with love!</p>
             <div class="product-price">
               <div class="pricing little-heading">$75</div>
-              <a href="#" class="primary-btn">Add</a>
+              <button class="primary-btn add-to-cart">Add</button>
             </div>
           </div>
         </div>
 
-        <div class="menu-card">
+        <div class="menu-card" data-name="Red Velvet Delight" data-price="80" data-img="images/cake5.jpg">
           <img src="images/cake5.jpg" alt="" />
           <div class="menu-text">
-            <h4 class="little-heading">Special Designer Chocolate Red</h4>
+            <h4 class="little-heading">Red Velvet Delight</h4>
             <p class="para-gray">Say it with Chocolate, seal it with love!</p>
             <div class="product-price">
-              <div class="pricing little-heading">$75</div>
-              <a href="#" class="primary-btn">Add</a>
+              <div class="pricing little-heading">$80</div>
+              <button class="primary-btn add-to-cart">Add</button>
             </div>
           </div>
         </div>
 
-        <div class="menu-card">
+        <div class="menu-card" data-name="Classic Black Forest" data-price="65" data-img="images/cake3.jpg">
           <img src="images/cake3.jpg" alt="" />
           <div class="menu-text">
-            <h4 class="little-heading">Special Designer Chocolate Red</h4>
+            <h4 class="little-heading">Classic Black Forest</h4>
             <p class="para-gray">Say it with Chocolate, seal it with love!</p>
             <div class="product-price">
-              <div class="pricing little-heading">$75</div>
-              <a href="#" class="primary-btn">Add</a>
+              <div class="pricing little-heading">$65</div>
+              <button class="primary-btn add-to-cart">Add</button>
             </div>
           </div>
         </div>
 
-        <div class="menu-card">
+        <div class="menu-card" data-name="White Forest Fantasy" data-price="70" data-img="images/cake7.jpg">
           <img src="images/cake7.jpg" alt="" />
           <div class="menu-text">
-            <h4 class="little-heading">Special Designer Chocolate Red</h4>
+            <h4 class="little-heading">White Forest Fantasy</h4>
             <p class="para-gray">Say it with Chocolate, seal it with love!</p>
             <div class="product-price">
-              <div class="pricing little-heading">$75</div>
-              <a href="#" class="primary-btn">Add</a>
+              <div class="pricing little-heading">$70</div>
+              <button class="primary-btn add-to-cart">Add</button>
             </div>
           </div>
         </div>
 
-        <div class="menu-card">
+        <div class="menu-card" data-name="Pineapple Paradise" data-price="55" data-img="images/cake8.jpg">
           <img src="images/cake8.jpg" alt="" />
           <div class="menu-text">
-            <h4 class="little-heading">Special Designer Chocolate Red</h4>
+            <h4 class="little-heading">Pineapple Paradise</h4>
             <p class="para-gray">Say it with Chocolate, seal it with love!</p>
             <div class="product-price">
-              <div class="pricing little-heading">$75</div>
-              <a href="#" class="primary-btn">Add</a>
+              <div class="pricing little-heading">$55</div>
+              <button class="primary-btn add-to-cart">Add</button>
             </div>
           </div>
         </div>
