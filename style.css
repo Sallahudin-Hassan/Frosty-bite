@@ -5,6 +5,13 @@
     font-family: 'Segoe UI', sans-serif;
 }
 
+button{
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
 
 :root{
   --pink: #e82f7a;
@@ -402,6 +409,7 @@ img{
     width: 100%;
     text-align: center;
     justify-content: center;
+    cursor: pointer;
 }
 
 /* ------------toast-notification----------- */
@@ -546,6 +554,9 @@ img{
     -o-border-radius: 50px;
     border: 2px solid transparent;
     font-weight: 600;
+    cursor: pointer;
+    display: inline-block;
+    transition: 0.2s ease-in-out;
 }
 .primary-btn:hover{
     color: var(--pink);
@@ -558,6 +569,7 @@ img{
     -ms-border-radius: 50px;
     -o-border-radius: 50px;
     border: 2px solid var(--pink);
+    cursor: pointer;
 }
 .secondery-btn{
     color: var(--pink);
@@ -720,6 +732,9 @@ img{
 }
 .menu-section-grid.wrapper{
     padding-block: 1rem 8rem;
+}
+.add-to-cart{
+    cursor: pointer;
 }
 
 .offer-section{
