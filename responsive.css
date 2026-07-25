@@ -65,10 +65,19 @@
         display: none;
     }
     .hamburger{
-        display: block;
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
     }
     .nav-btns{
         display: none;
+    }
+    .mobile-cart{
+        font-size: 2.4rem;
+        color: var(--pink);
+        display: flex;
+        align-items: center;
+        position: relative;
     }
     .hero-container{
 

@@ -53,6 +53,29 @@ cartToggle.addEventListener("click", (e)=>{
 cartClose.addEventListener("click", closeCart);
 cartOverlay.addEventListener("click", closeCart);
 
+// Mobile cart toggle
+const mobileCartToggle = document.getElementById("mobileCartToggle");
+const mobileCartBadge = document.getElementById("mobileCartBadge");
+
+if(mobileCartToggle){
+    mobileCartToggle.addEventListener("click", (e)=>{
+        e.preventDefault();
+        openCart();
+    });
+}
+
+// Sync mobile badge with desktop badge
+function syncMobileBadge(){
+    if(mobileCartBadge){
+        if(cart.length === 0){
+            mobileCartBadge.classList.remove("active");
+        } else {
+            mobileCartBadge.classList.add("active");
+            mobileCartBadge.textContent = cart.reduce((sum, item) => sum + item.qty, 0);
+        }
+    }
+}
+
 function updateCartUI(){
     cartItems.innerHTML = "";
 
@@ -92,6 +115,7 @@ function updateCartUI(){
 
         cartTotal.textContent = "$" + total;
     }
+    syncMobileBadge();
 }
 
 // ---------------Toast Functionality---------------
@@ -222,3 +246,5 @@ tl.from(".hero-images .bottom-tag",{
 
 
 }
+
+heroAni();
